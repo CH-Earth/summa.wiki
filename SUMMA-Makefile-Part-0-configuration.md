@@ -69,3 +69,18 @@ INCLUDES = -I$(NCAR_INC_NETCDF) -I$(NCAR_INC_OPENBLAS)
 LIBRARIES = -L$(NCAR_LDFLAGS_NETCDF) -lnetcdff -L$(NCAR_LDFLAGS_OPENBLAS) $(NCAR_LIBS_OPENBLAS)
 ```
 
+### MacOS Mojave with homebrew
+```
+Machine/operating system: MacOS Mojave (10.14.6) with homebrew (https://brew.sh/)
+Fortran compiler: gfortran: gcc version 9.2.0 (Homebrew GCC 9.2.0) 
+Comments: The following brew installed packages are used: gcc, netcdf, lapack
+Date: 2019/08/28
+
+Entries in Part 0 of Makefile:
+------------------------------
+FC = gfortran
+FC_EXE = gfortran
+INCLUDES = -I/usr/local/Cellar/netcdf/4.6.3_1/include -I/usr/local/Cellar/lapack/3.8.0_2/include
+LIBRARIES = -L/usr/local/Cellar/netcdf/4.6.3_1/lib -lnetcdff -L/usr/local/Cellar/lapack/3.8.0_2/lib -lblas -llapack
+```
+
