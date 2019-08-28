@@ -38,7 +38,7 @@ Machine/operating system: Cheyenne (cheyenne.ucar.edu)
 Fortran compiler: ifort
 Comments: Before compiling, you need to load the right modules: 
 `module load intel` and `module load mkl`. 
-With `mkl` loaded you do not need to specify any of the lapack of blas libraries. 
+With `mkl` loaded you do not need to specify any of the lapack or blas libraries. 
 Using the environment variables rather than absolute paths to specify the netCDF 
 include files and libraries makes this more robust.
 Date: 2019/08/28
