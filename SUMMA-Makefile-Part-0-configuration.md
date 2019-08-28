@@ -84,3 +84,18 @@ INCLUDES = -I/usr/local/Cellar/netcdf/4.6.3_1/include -I/usr/local/Cellar/lapack
 LIBRARIES = -L/usr/local/Cellar/netcdf/4.6.3_1/lib -lnetcdff -L/usr/local/Cellar/lapack/3.8.0_2/lib -lblas -llapack
 ```
 
+### Hydro-C1 with gfortran
+```
+Machine/operating system: Hydro-C1 (hydro-c1.ucar.edu)
+Fortran compiler: gfortran
+Comments: Before compiling, setenv LD_RUN_PATH '/opt/netcdf-4.7.0/gcc-6.3.0/lib' so that the correct shared libs are found at run time. 
+Date: 2019/08/28
+
+Entries in Part 0 of Makefile:
+------------------------------
+FC = gfortran
+FC_EXE = /usr/bin/gfortran
+INCLUDES = -I/opt/netcdf4-gnu/include b-I/usr/lib/lapack/
+LIBRARIES = -L$/opt/netcdf4-gnu/lib -lnetcdff -L/usr/lib/lapack/ -llapack
+
+```
