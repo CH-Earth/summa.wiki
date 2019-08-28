@@ -96,6 +96,6 @@ Entries in Part 0 of Makefile:
 FC = gfortran
 FC_EXE = /usr/bin/gfortran
 INCLUDES = -I/opt/netcdf4-gnu/include -I/usr/lib/lapack/
-LIBRARIES = -L$/opt/netcdf4-gnu/lib -lnetcdff -L/usr/lib/lapack/ -llapack
+LIBRARIES = -L/opt/netcdf4-gnu/lib -lnetcdff -L/usr/lib/lapack/ -llapack
 
 ```
