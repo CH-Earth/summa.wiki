@@ -88,14 +88,15 @@ LIBRARIES = -L/usr/local/Cellar/netcdf/4.6.3_1/lib -lnetcdff -L/usr/local/Cellar
 ```
 Machine/operating system: Hydro-C1 (hydro-c1.ucar.edu)
 Fortran compiler: gfortran
-Comments: Before compiling, setenv LD_RUN_PATH '/opt/netcdf-4.7.0/gcc-6.3.0/lib' so that the correct shared libs are found at run time. 
+Comments: Before compiling, `setenv LD_RUN_PATH '/opt/netcdf4-gnu/lib'`
+so that the correct shared libs are found at run time. 
 Date: 2019/08/28
 
 Entries in Part 0 of Makefile:
 ------------------------------
 FC = gfortran
 FC_EXE = /usr/bin/gfortran
-INCLUDES = -I/opt/netcdf4-gnu/include -I/usr/lib/lapack/
+INCLUDES = -I/opt/netcdf4-gnu/include
 LIBRARIES = -L/opt/netcdf4-gnu/lib -lnetcdff -L/usr/lib/lapack/ -llapack
 
 ```
