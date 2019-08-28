@@ -1,6 +1,17 @@
 To make it easier to compile SUMMA on your system, this page serves to document versions of Part 0 of the Makefile (the user-configurable part) for different compilers, systems, and libraries. Even if you don't find what you need here, it may point you in the right direction for configuring the Makefile for your system.
 
-Recommended use of the Makefile: Copy it to Makefile.local, edit that file to your heart's content, then build SUMMA with `make -f build/Makefile.local` from the top-level SUMMA directory. Don't include Makefile.local in any pull requests.
+Recommended uses of the Makefile: 
+* Copy it to Makefile.local, edit that file to your heart's content, then build SUMMA with `make -f build/Makefile.local` from the top-level SUMMA directory. Don't include Makefile.local in any pull requests. 
+* Alternatively, just leave the Makefile alone, but write a small shell script (e.g. `build_summa.sh`) in which you specify the configurable variables and then run make, e.g. in bash:
+```bash
+#!/bin/bash
+export F_MASTER=/Users/user/code/summa
+export FC=gfortran
+export FC_EXE=gfortran
+export INCLUDES='-I/usr/local/Cellar/netcdf/4.6.3_1/include -I/usr/local/Cellar/lapack/3.8.0_2/include'
+export LIBRARIES='-L/usr/local/Cellar/netcdf/4.6.3_1/lib -lnetcdff -L/usr/local/Cellar/lapack/3.8.0_2/lib -lblas -llapack'
+make -f ${F_MASTER}/build/Makefile
+```
 
 For the following, please use the template when adding your own configuration. Include the name of the compiler and the machine/operating system that you are using as well as the date on which this configuration worked for you.
 
@@ -25,8 +36,11 @@ LIBRARIES =
 ```
 Machine/operating system: Cheyenne (cheyenne.ucar.edu)
 Fortran compiler: ifort
-Comments: Before compiling, you need to load the right modules: `module load intel` and `module load mkl`. With `mkl` loaded you do not need to specify any of the lapack of blas libraries. Using the environment variables rather than 
-absolute paths to specify the netCDF include files and libraries makes this more robust.
+Comments: Before compiling, you need to load the right modules: 
+`module load intel` and `module load mkl`. 
+With `mkl` loaded you do not need to specify any of the lapack of blas libraries. 
+Using the environment variables rather than absolute paths to specify the netCDF 
+include files and libraries makes this more robust.
 Date: 2019/08/28
 
 Entries in Part 0 of Makefile:
@@ -41,7 +55,10 @@ LIBRARIES = -L$(NCAR_LDFLAGS_NETCDF) -lnetcdff
 ```
 Machine/operating system: Cheyenne (cheyenne.ucar.edu)
 Fortran compiler: gfortran
-Comments: Before compiling, you need to load the right modules: `module load gnu` and `module load openblas`
+Comments: Before compiling, you need to load the right modules: 
+`module load gnu` and `module load openblas`
+Using the environment variables rather than absolute paths to specify the netCDF 
+and openblas include files and libraries makes this more robust.
 Date: 2019/08/28
 
 Entries in Part 0 of Makefile:
