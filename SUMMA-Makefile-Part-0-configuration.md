@@ -84,7 +84,7 @@ INCLUDES = -I/usr/local/Cellar/netcdf/4.6.3_1/include -I/usr/local/Cellar/lapack
 LIBRARIES = -L/usr/local/Cellar/netcdf/4.6.3_1/lib -lnetcdff -L/usr/local/Cellar/lapack/3.8.0_2/lib -lblas -llapack
 ```
 
-### Hydro-C1 with gfortran
+### Hydro-C1 (NCAR RAL) with gfortran
 ```
 Machine/operating system: Hydro-C1 (hydro-c1.ucar.edu)
 Fortran compiler: gfortran
