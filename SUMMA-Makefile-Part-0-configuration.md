@@ -100,3 +100,18 @@ INCLUDES = -I/opt/netcdf4-gnu/include
 LIBRARIES = -L/opt/netcdf4-gnu/lib -lnetcdff -L/usr/lib/lapack/ -llapack
 
 ```
+
+### Graham with ifort
+```
+Machine/operating system: Graham (graham.computecanada.ca)
+Fortran compiler: ifort
+Comments: Before compiling, load the most recent intel module. Check the available versions with: `module spider intel`. Then load the latest version: `module load intel/2019.3`. 
+Lapack and blas libraries are loaded with library argument `-mkl`.
+Date: 2020/07/30
+Entries in Part 0 of Makefile:
+------------------------------
+FC = ifort
+FC_EXE = /cvmfs/restricted.computecanada.ca/easybuild/software/2017/Core/ifort/2019.3.199/compilers_and_libraries_2019.3.199/linux/bin/intel64/ifort
+INCLUDES = -I/cvmfs/soft.computecanada.ca/easybuild/software/2017/avx/Compiler/intel2016.4/netcdf-fortran/4.4.4/include
+LIBRARIES = -L/cvmfs/soft.computecanada.ca/easybuild/software/2017/avx/Compiler/intel2016.4/netcdf-fortran/4.4.4/lib -lnetcdff -mkl
+```
