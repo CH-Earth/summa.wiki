@@ -105,9 +105,11 @@ LIBRARIES = -L/opt/netcdf4-gnu/lib -lnetcdff -L/usr/lib/lapack/ -llapack
 ```
 Machine/operating system: Graham (graham.computecanada.ca)
 Fortran compiler: ifort
-Comments: Before compiling, load the most recent intel module. Check the available versions with: `module spider intel`. Then load the latest version: `module load intel/2019.3`. 
+Comments: Before compiling, load the most recent intel module. Check the available versions with: 
+`module spider intel`. Then load the latest version: `module load intel/2019.3`. 
 Lapack and blas libraries are loaded with library argument `-mkl`.
 Date: 2020/07/30
+
 Entries in Part 0 of Makefile:
 ------------------------------
 FC = ifort
